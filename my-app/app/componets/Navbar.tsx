@@ -1,11 +1,19 @@
 import React from 'react'
-
+import Link from 'next/link'
+import {Moon} from 'lucide-react'
 const Navbar = () => {
   return (
-    <div>
-        <h1>Navbar</h1>
-      
-    </div>
+    <nav>
+       {/*right  */}
+
+       collapseButton
+
+       {/* left */}
+       <div>
+        <Link href={"/"}>Dashbord</Link>
+        <Moon />
+       </div>
+    </nav>
   )
 }
 
